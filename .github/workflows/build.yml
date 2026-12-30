@@ -24,6 +24,11 @@ jobs:
             zlib1g-dev libncurses5-dev libncursesw5-dev cmake libffi-dev libssl-dev
           pip install "buildozer==1.5.0" cython
 
+      - name: Accept SDK licenses
+        run: |
+          mkdir -p ~/.buildozer/android/platform
+          yes | ~/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --licenses || true
+
       - name: Build with buildozer
         run: buildozer -v android debug
 
