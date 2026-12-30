@@ -26,7 +26,8 @@ jobs:
 
       - name: Build
         run: |
-          yes | buildozer -v android debug || buildozer -v android debug
+          rm -rf .buildozer
+          yes | buildozer -v android debug
 
       - uses: actions/upload-artifact@v4
         with:
