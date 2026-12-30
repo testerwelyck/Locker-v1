@@ -15,3 +15,4 @@ android.ndk = 25b
 android.archs = arm64-v8a
 android.permissions = READ_EXTERNAL_STORAGE,READ_MEDIA_AUDIO,SYSTEM_ALERT_WINDOW
 android.accept_sdk_license = True
+p4a.branch = v2024.01.21
